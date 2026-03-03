@@ -10,7 +10,6 @@ Scrapes Reddit, Yelp, Google Places, TikTok, and Instagram to build a
 ```bash
 pip install praw requests pandas
 ```
-
 ---
 
 ## API Keys (get these first)
