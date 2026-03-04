@@ -1,4 +1,4 @@
-# East Village Restaurant Buzz Pipeline
+# NYC Restaurant Scoring Model
 
 Scrapes Reddit, Yelp, Google Places, TikTok, and Instagram to build a
 **frequency + composite buzz score** for restaurants in East Village, NYC.
